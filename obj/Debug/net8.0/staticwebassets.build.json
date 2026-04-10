@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "UzC7bnKtzq4LJ3QetQHpPxlp7dzHOfqK+ANsFpvbB2k=",
+  "Source": "ControlMed.Api",
+  "BasePath": "_content/ControlMed.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
